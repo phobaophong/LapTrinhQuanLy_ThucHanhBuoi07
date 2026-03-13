@@ -5,7 +5,7 @@ using System.Text;
 
 namespace QuanLyBanHang.Data
 {
-    internal class HangSanXuat
+    public class HangSanXuat
     {
         public int ID { get; set; }
         public string TenHangSanXuat { get; set; }

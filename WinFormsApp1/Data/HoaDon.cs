@@ -6,7 +6,7 @@ using System.Text;
 
 namespace QuanLyBanHang.Data
 {
-    internal class HoaDon
+    public class HoaDon
     {
         public int ID { get; set; }
         public int NhanVienID { get; set; }

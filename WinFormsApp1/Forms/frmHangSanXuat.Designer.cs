@@ -167,9 +167,10 @@
             // groupBox2
             // 
             groupBox2.Controls.Add(dataGridView);
+            groupBox2.Dock = DockStyle.Bottom;
             groupBox2.Location = new Point(0, 128);
             groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(818, 471);
+            groupBox2.Size = new Size(818, 473);
             groupBox2.TabIndex = 4;
             groupBox2.TabStop = false;
             groupBox2.Text = "Danh sách các hàng sản xuất";
@@ -187,7 +188,7 @@
             dataGridView.Name = "dataGridView";
             dataGridView.RowHeadersVisible = false;
             dataGridView.RowHeadersWidth = 51;
-            dataGridView.Size = new Size(812, 445);
+            dataGridView.Size = new Size(812, 447);
             dataGridView.TabIndex = 1;
             // 
             // ID
@@ -212,7 +213,8 @@
             Controls.Add(groupBox1);
             Controls.Add(groupBox2);
             Name = "frmHangSanXuat";
-            Text = "frmHangSanXuat";
+            Text = "Hãng sản xuất";
+            WindowState = FormWindowState.Maximized;
             Load += frmHangSanXuat_Load;
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
