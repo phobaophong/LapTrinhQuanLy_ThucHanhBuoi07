@@ -22,6 +22,7 @@ namespace QuanLyBanHang.Forms
         frmHoaDon hoaDon = null;
         frmDangNhap dangNhap = null;
         frmThongKeSanPham thongKeSanPham = null;
+        frmThongKeDoanhThu thongKeDoanhThu = null;
         string hoVaTenNhanVien = ""; // Lấy tên người dùng hiển thị vào thanh Status. 
         public frmMain()
         {
@@ -270,6 +271,18 @@ namespace QuanLyBanHang.Forms
             }
             else
                 thongKeSanPham.Activate();
+        }
+
+        private void mnuThongKeDoanhThu_Click(object sender, EventArgs e)
+        {
+            if(thongKeDoanhThu == null || thongKeDoanhThu.IsDisposed)
+            {
+                thongKeDoanhThu = new frmThongKeDoanhThu();
+                thongKeDoanhThu .MdiParent = this;
+                thongKeDoanhThu.Show();
+            }
+            else
+                thongKeDoanhThu.Activate();
         }
     }
 }

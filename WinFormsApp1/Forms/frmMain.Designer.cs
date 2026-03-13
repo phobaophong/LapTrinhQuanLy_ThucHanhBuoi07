@@ -167,6 +167,7 @@
             mnuThongKeDoanhThu.Name = "mnuThongKeDoanhThu";
             mnuThongKeDoanhThu.Size = new Size(234, 26);
             mnuThongKeDoanhThu.Text = "Thống kê doanh thu...";
+            mnuThongKeDoanhThu.Click += mnuThongKeDoanhThu_Click;
             // 
             // mnuTroGiup
             // 

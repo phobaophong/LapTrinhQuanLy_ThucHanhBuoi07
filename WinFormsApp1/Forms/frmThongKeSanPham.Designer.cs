@@ -58,6 +58,7 @@
             Name = "frmThongKeSanPham";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Thống kê sản phẩm";
+            WindowState = FormWindowState.Maximized;
             Load += frmThongKeSanPham_Load;
             ResumeLayout(false);
         }

@@ -16,7 +16,7 @@ namespace QuanLyBanHang.Forms
 
         QLBHDbContext context = new QLBHDbContext();
         QLBHDataSet.DanhSachSanPhamDataTable danhSachSanPhamDataTable = new QLBHDataSet.DanhSachSanPhamDataTable();
-        string reportsFolder = Application.StartupPath.Replace("bin\\Debug\\net5.0-windows", "Reports");
+        string reportsFolder = Application.StartupPath.Replace("bin\\Debug\\net10.0-windows", "Reports");
         public frmThongKeSanPham()
         {
             InitializeComponent();
@@ -41,16 +41,17 @@ namespace QuanLyBanHang.Forms
             danhSachSanPhamDataTable.Clear();
             foreach (var row in danhSachSanPham)
             {
-                danhSachSanPhamDataTable.AddDanhSachSanPhamRow(row.ID,
-                 row.HangSanXuatID,
-                 row.TenHangSanXuat,
-                 row.LoaiSanPhamID,
-                 row.TenLoai,
-                 row.TenSanPham,
-                 row.DonGia,
-                 row.SoLuong,
-                 row.HinhAnh,
-                 row.MoTa);
+                danhSachSanPhamDataTable.AddDanhSachSanPhamRow(
+                    row.ID,
+                    row.HangSanXuatID,
+                    row.TenHangSanXuat,
+                    row.LoaiSanPhamID,
+                    row.TenLoai,
+                    row.TenSanPham,
+                    row.DonGia,
+                    row.SoLuong,
+                    row.HinhAnh,
+                    row.MoTa);
             }
 
             ReportDataSource reportDataSource = new ReportDataSource();
